@@ -1,0 +1,515 @@
+
+
+FLARE FLOSS RESULTS (version 3.1.1)
+
++------------------------+------------------------------------------------------------------------------------+
+| file path              | rust_tickler                                                                       |
+| identified language    | unknown                                                                            |
+| extracted strings      |                                                                                    |
+|  static strings        | 466 (3807 characters)                                                              |
+|   language strings     |   0 (   0 characters)                                                              |
+|  stack strings         | 0                                                                                  |
+|  tight strings         | 0                                                                                  |
+|  decoded strings       | 0                                                                                  |
++------------------------+------------------------------------------------------------------------------------+
+
+
+ ──────────────────────────── 
+  FLOSS STATIC STRINGS (466)  
+ ──────────────────────────── 
+
++-----------------------------------+
+| FLOSS STATIC STRINGS: ASCII (465) |
++-----------------------------------+
+
+!This program cannot be run in DOS mode.
+RichB
+.text
+`.rdata
+@.data
+.pdata
+@.reloc
+VWUSH
+([]_^
+AVVWSH
+([_^A^
+AWAVAUATVWUSH
+D$PL
+t$XH
+D$ H
+D$PH
+D$0H
+D$ H
+D$0H
+D$`L
+|$pL
+|$PH
+D$XH
+L$ H
+|$PH
+T$pH
+L$xA
+0u0A
+mfffff.
+)D$0
+)D$ I
+T$ A
+D$pH
+|$PL
+t$XH
+t$`H
+D$hH
+D$ H
+|$0H
+[]_^A\A]A^A_
+D$pH
+AVVWSH
+D$ H
+|$0H
+\$8L
+t$@H
+L$HH
+T$0H
+D$0H
+D$0H
+\$8L
+t$@H
+|$xH
+D$HH
+D$xH
+D$XH
+T$0H
+L$8A
+[_^A^
+AWAVATVWSH
+"fff.
+([_^A\A^A_
+AWAVVWSH
+@[_^A^A_
+VWSH
+0[_^
+AWAVVWSH
+)T$@
+)L$0
+)D$ H
+T$ H
+D$ L
+P[_^A^A_
+AVVWSH
+D$ H
+D$ H
+D$(H
+L$(I
+8[_^A^
+L$+H
+L$0H
+L$ H
+D$01
+AWAVVWSH
+ [_^A^A_H
+ [_^A^A_
+)D$P
+D$0H
+T$(H
+D$PH
+D$ H
+D$P=
+T$X1
+VWSH
+;ujI
+L$8H
+D$@H
+L$ L
+D$(H
+P[_^
+L$(H
+T$0I
+VWSH
+L$ H
+0[_^
+AWAVAUATVWUSH
+fffff.
+([]_^A\A]A^A_
+VWSH
+T$,I
+0[_^
+AWAVVWSH
+T$$A
+T$%A
+T$&A
+T$'A
+D$(H
+L$(H
+0[_^A^A_
+VWSH
+ [_^
+ [_^
+AWAVVWSH
+D$(H
+0[_^A^A_
+AVVWSH
+([_^A^
+AWAVAUATVWUSH
+)t$@L
+ffff.
+!fff.
+L$0H
+|$/wOH
+|$0H
+L$8L
+|$0H
+L$0H
+|$0H
+L$8H
+(t$@H
+X[]_^A\A]A^A_
+|$0H
+(_^H
+AWAVVWSH
+ [_^A^A_
+ [_^A^A_
+AWAVAUATVWUSH
+([]_^A\A]A^A_
+(_^I
+AWAVVWSH
+t$PH
+)D$P
+D$0H
+|$(L
+t$ H
+D$P=
+T$X1
+[_^A^A_
+L$hH
+D$pM
+L$PH
+T$XL
+T$pL
+D$xH
+L$PH
+H9|$`u&H
+T$XH
+AVVWS
+L$8H
+T$8L
+L$4H
+|$4I9
+L$4H
+[_^A^
+AWAVAUATVWS
+[_^A\A]A^A_
+T$@I
+d$@H
+L$@H
+\$ H
+T$@A
+\$ H
+T$@A
+D$0L
+D$0D
+t$(H
+|$ L
+tbLc
+AWAVAUATVWUSH
+D$@H
+T$Ht=f
+D$8H
+)D$P
+l$PL
+d$4H
+l$ L
+L$@H
+T$8t[H
+L$@H
+T$8u
+h[]_^A\A]A^A_
+AWAVAUATVWUSH
+D$8H
+L$(H
+T$0M
+D$@M
+|$(f
+L$(H
+D$0I
+"ffff.
+T$8f
+D$<f
+L$>K
+F0L9
+D$@I;X
+|$(f
+L$(H
+D$0I
+L$(L
+L$0H
+H[]_^A\A]A^A_
+AWAVAUATVWUSH
+|$0D
+8[]_^A\A]A^A_I
+T$0I
+u@D)d$,E
+f;|$,
+8[]_^A\A]A^A_
+AVVWSI
+[_^A^
+AWAVVWSH
+[_^A^A_
+AVVWUSH
+ffff.
+[]_^A^
+AWAVAUATVWSH
+\$PfD
+T$@fD
+L$0fD
+D$ f
+t{E1
+tfE1
+tQE1
+t<E1
+t'E1
+<1I!
+_ I9
+(D$ D
+(L$0D
+(T$@D
+(\$PH
+`[_^A\A]A^A_
+\$@H
+t$HH
+t!eH
+uxHc
+uTL+
+ H3E
+\$PH
+L$0L
+L$(H
+L$ 3
+L$PH
+D$PH
+D$@H
+u/HcH<H
+;csm
+\$03
+\$0H
+\$0H
+UWAVH
+ineIA
+ntelD
+Genu
+t(=`
+t!=p
+ w$H
+\$83
+t$@H
+A^_]
+L$@H
+D$HH
+L$(L
+D$@H
+D$0H
+L$0H
+T$8L
+VWSH
+ [_^
+VWSH
+ [_^
+L$@L
+D$PL
+L$HH
+L$(L
+T$@L
+D$0H
+L$0H
+T$8L
+D$8H
+T$/H
+D$0I
+D$ L
+D$@H
+T$7H
+D$8I
+D$ L
+D$8H
+T$/H
+D$0I
+D$ L
+AVVWSH
+([_^A^
+|$'H
+VWSH
+ [_^
+AWAVAUATVWSH
+t$(L
+ffff.
+L$(A
+t$(L
+L$(A
+D$,H
+T$(H
+0[_^A\A]A^A_
+QQQQQQQQQQQQQQQQQQQQ
+<redacted>
+@n\!
+|9G[
+<redacted>
+<redacted>
+<redacted>
+<redacted>
+<redacted>
+kernel32
+<redacted>
+failed to write the buffered data
+<redacted>
+stream did not contain valid UTF-8
+<redacted>
+failed to write whole buffer
+SetThreadDescription
+Windows stdio in console mode does not support writing non-UTF-8 byte sequences
+Windows stdin in console mode does not support non-UTF-16 input; encountered unpaired surrogate
+RSDS
+rust_tickler_1.pdb
+.text
+.text$mn
+.text$mn$00
+.text$unlikely
+.text$x
+.idata$5
+.00cfg
+.CRT$XCA
+.CRT$XCAA
+.CRT$XCU
+.CRT$XCZ
+.CRT$XIA
+.CRT$XIAA
+.CRT$XIAC
+.CRT$XIZ
+.CRT$XLA
+.CRT$XLB
+.CRT$XLZ
+.CRT$XPA
+.CRT$XPZ
+.CRT$XTA
+.CRT$XTZ
+.rdata
+.rdata$T
+.rdata$voltmd
+.rdata$zzzdbg
+.rtc$IAA
+.rtc$IZZ
+.rtc$TAA
+.rtc$TZZ
+.tls
+.tls$
+.tls$ZZZ
+.xdata
+.idata$2
+.idata$3
+.idata$4
+.idata$6
+.data
+.bss
+.pdata
+WakeByAddressSingle
+WaitOnAddress
+WakeByAddressAll
+api-ms-win-core-synch-l1-2-0.dll
+WaitForSingleObject
+GetLastError
+GetStdHandle
+SetThreadStackGuarantee
+AddVectoredExceptionHandler
+GetCurrentThread
+GetProcessHeap
+HeapFree
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+HeapReAlloc
+QueryPerformanceCounter
+GetCurrentProcessId
+GetModuleHandleW
+GetConsoleMode
+GetProcAddress
+HeapAlloc
+GetModuleHandleA
+SetLastError
+GetConsoleOutputCP
+MultiByteToWideChar
+WriteConsoleW
+WideCharToMultiByte
+ReadConsoleW
+KERNEL32.dll
+NtWriteFile
+RtlNtStatusToDosError
+NtReadFile
+ntdll.dll
+memcpy
+memcmp
+memset
+memmove
+__C_specific_handler
+__current_exception
+__current_exception_context
+VCRUNTIME140.dll
+_seh_filter_exe
+_set_app_type
+__setusermatherr
+_configure_narrow_argv
+_initialize_narrow_environment
+_get_initial_narrow_environment
+_initterm
+_initterm_e
+exit
+_exit
+_set_fmode
+__p___argc
+__p___argv
+_cexit
+_c_exit
+_register_thread_local_exe_atexit_callback
+_configthreadlocale
+_set_new_mode
+__p__commode
+_initialize_onexit_table
+_register_onexit_function
+_crt_atexit
+terminate
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-locale-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+InitializeSListHead
+IsDebuggerPresent
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+IsProcessorFeaturePresent
+7=06*gagg30d03gf2`f5g5dba3c0hhcd2c`4b,
+
+
++------------------------------------+
+| FLOSS STATIC STRINGS: UTF-16LE (1) |
++------------------------------------+
+
+main
+
+
+ ───────────────────────── 
+  FLOSS STACK STRINGS (0)  
+ ───────────────────────── 
+
+
+
+ ───────────────────────── 
+  FLOSS TIGHT STRINGS (0)  
+ ───────────────────────── 
+
+
+
+ ─────────────────────────── 
+  FLOSS DECODED STRINGS (0)  
+ ─────────────────────────── 
+
+

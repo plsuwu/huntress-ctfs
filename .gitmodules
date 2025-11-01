@@ -1,0 +1,6 @@
+[submodule "2025/i_forgot/volatility3"]
+	path = 2025/i_forgot/volatility3
+	url = https://github.com/volatilityfoundation/volatility3
+[submodule "2025/dtmf-decoder"]
+	path = 2025/dtmf-decoder
+	url = https://github.com/ribt/dtmf-decoder
